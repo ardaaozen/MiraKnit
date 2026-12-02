@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6793510512"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download MiraKnit on the App Store" height="50"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.miraknit.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get MiraKnit on Google Play" height="50"></a>
+  <a href="https://apps.apple.com/app/id6793510512"><img src="assets/badges/app-store-en.svg" alt="Download MiraKnit on the App Store" width="180" height="60"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.miraknit.app"><img src="assets/badges/google-play-en.png" alt="Get MiraKnit on Google Play" width="180" height="60"></a>
 </p>
 
 ## From first stitch to finished piece
