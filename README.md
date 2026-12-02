@@ -1,24 +1,32 @@
 ![MiraKnit](assets/premium-cover.svg)
 
-<p align="center"><a href="https://apps.apple.com/app/id6793510512"><img src="https://raw.githubusercontent.com/ardaaozen/ardaaozen/01c1593/assets/badges/app-store-tr.png" alt="App Store'dan indir" height="54"></a></p>
+<p align="center">
+  <a href="https://apps.apple.com/app/id6793510512"><img src="https://raw.githubusercontent.com/ardaaozen/ardaaozen/01c1593/assets/badges/app-store-tr.png" alt="Download MiraKnit on the App Store" height="54"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.miraknit.app"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get MiraKnit on Google Play" height="54"></a>
+</p>
 
 <h1 align="center">MiraKnit</h1>
 
 <p align="center">
   <strong>Learn knitting, follow modern patterns, and preserve every finished piece.</strong><br>
-  A calm, structured knitting studio designed for iPhone.
+  A calm, structured knitting studio for iOS and Android.
 </p>
 
 <p align="center">
-  <img alt="Platform" src="https://img.shields.io/badge/Platform-iPhone-111111?logo=apple&logoColor=white">
+  <img alt="Platforms: iOS and Android" src="https://img.shields.io/badge/Platforms-iOS%20%7C%20Android-111111">
   <img alt="Learning" src="https://img.shields.io/badge/Experience-Guided%20Learning-CB7B73">
-  <img alt="Languages" src="https://img.shields.io/badge/Languages-13-7A5C58">
-  <img alt="Status" src="https://img.shields.io/badge/Status-Live%20on%20the%20App%20Store-5B8C6A">
+  <img alt="Multilingual" src="https://img.shields.io/badge/Localization-Multilingual-7A5C58">
+  <img alt="Status" src="https://img.shields.io/badge/Status-App%20Store%20%26%20Google%20Play-5B8C6A">
 </p>
 
-## Available now
+This is the **shared public showcase** for MiraKnit on iOS and Android. It contains product information and previews; the application source code is maintained separately.
 
-MiraKnit **1.0.2** is live on the App Store with support for 13 languages. [Download MiraKnit on the App Store →](https://apps.apple.com/app/id6793510512)
+## Available on both platforms
+
+| Platform | Store | Devices |
+| --- | --- | --- |
+| iOS | [Download on the App Store](https://apps.apple.com/app/id6793510512) | iPhone and iPad |
+| Android | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.miraknit.app) | Android phones |
 
 ## Product at a glance
 
@@ -28,7 +36,7 @@ MiraKnit **1.0.2** is live on the App Store with support for 13 languages. [Down
 | **Audience** | Beginners building confidence and experienced makers organizing projects. |
 | **Core experience** | Short lessons, realistic patterns, progress tracking and a personal studio. |
 | **Design direction** | Calm hierarchy, focused steps and visual previews that reduce cognitive load. |
-| **Availability** | Live on the App Store · Version 1.0.2 |
+| **Availability** | App Store and Google Play |
 
 ## The MiraKnit flow
 
@@ -45,9 +53,11 @@ MiraKnit **1.0.2** is live on the App Store with support for 13 languages. [Down
 - Progress tracking across active projects
 - A lasting archive of finished handmade work
 - MiraKnit Pro collections and advanced lessons
-- 13 supported languages
+- Localized learning experience across both platforms
 
-## App Store previews
+## Product previews
+
+These App Store previews show the shared MiraKnit experience. The Google Play listing also uses localized cover, lessons, patterns, and studio artwork.
 
 <p align="center">
   <img src="assets/app-store/live/en/01-cover.jpg" width="15.5%" alt="MiraKnit App Store cover">
@@ -59,14 +69,14 @@ MiraKnit **1.0.2** is live on the App Store with support for 13 languages. [Down
 </p>
 
 <details>
-  <summary><strong>Türkçe App Store görselleri</strong></summary>
+  <summary><strong>Türkçe mağaza görselleri</strong></summary>
   <br>
   <img src="assets/app-store/tr/contact-sheet.png" alt="Mira Örgü Türkçe App Store görsel seti">
 </details>
 
 ## Türkçe
 
-Mira Örgü; kısa dersleri, modern modelleri, ilerleme takibini ve tamamlanan işler arşivini tek bir sakin deneyimde birleştirir. Kullanıcı temel tekniklerden başlayabilir, seviyesine uygun projeyi seçebilir ve bitirdiği parçaları fotoğraf ve notlarla saklayabilir.
+Mira Örgü, iOS ve Android'de kısa dersleri, modern modelleri, ilerleme takibini ve tamamlanan işler arşivini tek bir sakin deneyimde birleştirir. Kullanıcı temel tekniklerden başlayabilir, seviyesine uygun projeyi seçebilir ve bitirdiği parçaları fotoğraf ve notlarla saklayabilir.
 
 ## Legal
 
